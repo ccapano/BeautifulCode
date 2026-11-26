@@ -23,7 +23,7 @@ m = np.ones(n)
 # r = np.array([[0.0, 0.0, 0.0], [1.0, 0.0, 0.0]]) # main mass in origign
 # # based on circular stability -> centripedal = gravity to set normal IC for perfect circular
 # vperp = (G*m[0])**0.5
-# v = np.array([[0.0, 0.0, 0.0], [0.0, vperp - 0.5*vperp, 0.0]]) 
+# v = np.array([[0.0, 0.0, 0.0], [0.0, vperp, 0.0]]) 
 
 
 # Start in the center-of-mass frame with zero total momentum so that system remains in place 
